@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+
+<section class="dashboard">
+
+
+    <div class="dashboard-card">
+
+
+        <h1>
+            Welcome, {{ username }} 👋
+        </h1>
+
+
+        <p>
+            Manage your bus bookings easily.
+        </p>
+
+
+        <div class="dashboard-buttons">
+
+
+            <a href="/search" class="dash-btn">
+                🔍 Search Bus
+            </a>
+
+
+            <a href="/my-bookings" class="dash-btn">
+                🎫 My Bookings
+            </a>
+
+
+            <a href="/logout" class="dash-btn logout">
+                🚪 Logout
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+{% endblock %}

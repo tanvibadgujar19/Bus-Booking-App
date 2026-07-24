@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="auth-section">
+
+<div class="auth-card">
+
+<h1>
+Book Ticket 🚌
+</h1>
+
+
+<form action="/confirm-booking/{{ bus.BusId }}" method="POST">
+
+
+<label>
+Travel Date
+</label>
+
+<input 
+type="date"
+name="travel_date"
+required>
+
+
+<label>
+Number of Seats
+</label>
+
+<input 
+type="number"
+name="seats"
+min="1"
+max="{{ bus.AvailableSeats }}"
+required>
+
+
+<button type="submit">
+Confirm Booking
+</button>
+
+
+</form>
+
+
+</div>
+
+</section>
+
+
+{% endblock %}

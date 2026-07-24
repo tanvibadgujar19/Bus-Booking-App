@@ -1,10 +1,114 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Bus Booking Application</title>
-</head>
-<body>
-    <h1>Welcome to Bus Booking Application 🚍</h1>
-    <p>Our project starts here!</p>
-</body>
-</html>
+{% extends "base.html" %}
+
+{% block content %}
+
+
+<section class="hero-section">
+
+
+    <div class="hero-content">
+
+        <h1>
+            Book Your Bus Tickets Easily 🚍
+        </h1>
+
+
+        <p>
+            Safe • Fast • Comfortable Travel Across India
+        </p>
+
+
+        <a href="/search" class="main-btn">
+            Search Buses
+        </a>
+
+
+    </div>
+
+
+</section>
+
+
+
+<section class="routes-section">
+
+
+    <h2>
+        Popular Routes
+    </h2>
+
+
+    <div class="route-container">
+
+
+        <div class="route-card">
+
+            🚌
+
+            <h3>
+                Pune → Mumbai
+            </h3>
+
+            <p>
+                Starting from ₹500
+            </p>
+
+        </div>
+
+
+
+        <div class="route-card">
+
+            🚌
+
+            <h3>
+                Mumbai → Nashik
+            </h3>
+
+            <p>
+                Starting from ₹450
+            </p>
+
+        </div>
+
+
+
+        <div class="route-card">
+
+            🚌
+
+            <h3>
+                Delhi → Jaipur
+            </h3>
+
+            <p>
+                Starting from ₹600
+            </p>
+
+        </div>
+
+
+
+        <div class="route-card">
+
+            🚌
+
+            <h3>
+                Bangalore → Chennai
+            </h3>
+
+            <p>
+                Starting from ₹550
+            </p>
+
+        </div>
+
+
+
+    </div>
+
+
+</section>
+
+
+{% endblock %}

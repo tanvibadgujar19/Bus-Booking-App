@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+
+<section class="auth-section">
+
+
+<div class="auth-card">
+
+
+<h1>
+    Welcome Back 👋
+</h1>
+
+
+
+<form action="/login" method="POST">
+
+
+<input 
+type="email"
+name="email"
+placeholder="Email Address"
+required>
+
+
+
+<input
+type="password"
+name="password"
+placeholder="Password"
+required>
+
+
+
+<button type="submit">
+    Login
+</button>
+
+
+</form>
+
+
+
+<p>
+New user?
+
+<a href="/register">
+Create Account
+</a>
+
+</p>
+
+
+
+</div>
+
+
+</section>
+
+
+{% endblock %}

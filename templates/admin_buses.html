@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="dashboard">
+
+
+<h1>
+Manage Buses 🚌
+</h1>
+
+
+{% for bus in buses %}
+
+
+<div class="booking-card">
+
+
+<h2>
+{{ bus.BusName }}
+</h2>
+
+
+<p>
+📍 Route:
+
+{{ bus.Source }}
+
+→
+
+{{ bus.Destination }}
+
+</p>
+
+
+<p>
+⏰ Departure:
+
+{{ bus.DepartureTime }}
+
+</p>
+
+
+<p>
+💺 Total Seats:
+
+{{ bus.TotalSeats }}
+
+</p>
+
+
+<p>
+🟢 Available Seats:
+
+{{ bus.AvailableSeats }}
+
+</p>
+
+
+<p>
+💰 Ticket Price:
+
+₹{{ bus.TicketPrice }}
+
+</p>
+
+
+<a href="/delete-bus/{{ bus.BusId }}"
+class="cancel-btn">
+
+❌ Delete Bus
+
+</a>
+
+
+</div>
+
+
+{% endfor %}
+
+
+</div>
+
+
+{% endblock %}

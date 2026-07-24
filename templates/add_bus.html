@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="register-container">
+
+    <h1>Add New Bus</h1>
+
+    <form action="/add-bus" method="POST">
+
+        <input
+            type="text"
+            name="bus_name"
+            placeholder="Bus Name"
+            required>
+
+        <input
+            type="text"
+            name="source"
+            placeholder="Source"
+            required>
+
+        <input
+            type="text"
+            name="destination"
+            placeholder="Destination"
+            required>
+
+        <input
+            type="time"
+            name="departure_time"
+            required>
+
+        <input
+            type="number"
+            name="total_seats"
+            placeholder="Total Seats"
+            required>
+
+        <input
+            type="number"
+            name="ticket_price"
+            placeholder="Ticket Price"
+            required>
+
+        <button type="submit">
+            Add Bus
+        </button>
+
+    </form>
+
+</div>
+
+{% endblock %}

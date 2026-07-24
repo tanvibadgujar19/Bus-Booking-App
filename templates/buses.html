@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+
+<section class="bus-section">
+
+
+<h1>
+    Available Buses 🚌
+</h1>
+
+
+
+<div class="bus-container">
+
+
+{% if buses %}
+
+
+{% for bus in buses %}
+
+
+<div class="bus-card">
+
+
+    <h2>
+        🚌 {{ bus.BusName }}
+    </h2>
+
+
+    <p>
+        📍 {{ bus.Source }} 
+        →
+        {{ bus.Destination }}
+    </p>
+
+
+    <p>
+        🕒 Departure:
+        {{ bus.DepartureTime }}
+    </p>
+
+
+    <p>
+        💺 Available Seats:
+        {{ bus.AvailableSeats }}
+    </p>
+
+
+    <p class="price">
+
+        💰 ₹{{ bus.TicketPrice }}
+
+    </p>
+
+
+
+    <a href="/book/{{ bus.BusId }}" class="book-btn">
+
+        Book Now
+
+    </a>
+
+
+</div>
+
+
+
+{% endfor %}
+
+
+
+{% else %}
+
+
+<h2>
+    No buses found 😔
+</h2>
+
+
+{% endif %}
+
+
+</div>
+
+
+</section>
+
+
+
+{% endblock %}

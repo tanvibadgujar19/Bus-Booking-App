@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+
+<div class="dashboard">
+
+
+<h1>
+Registered Users 👥
+</h1>
+
+
+
+{% for user in users %}
+
+
+<div class="booking-card">
+
+
+<h2>
+{{ user.FullName }}
+</h2>
+
+
+<p>
+📧 Email:
+
+{{ user.Email }}
+
+</p>
+
+
+<p>
+📱 Phone:
+
+{{ user.Phone }}
+
+</p>
+
+
+<p>
+🆔 User ID:
+
+{{ user.UserId }}
+
+</p>
+
+
+</div>
+
+
+{% endfor %}
+
+
+
+</div>
+
+
+{% endblock %}

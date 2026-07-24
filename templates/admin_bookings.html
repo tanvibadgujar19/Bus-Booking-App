@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+
+<div class="dashboard">
+
+
+<h1>
+All Bookings 🚍
+</h1>
+
+
+
+{% for booking in bookings %}
+
+
+<div class="booking-card">
+
+
+<h2>
+{{ booking.BusName }}
+</h2>
+
+
+<p>
+👤 Passenger:
+{{ booking.UserName }}
+</p>
+
+
+<p>
+📧 Email:
+{{ booking.UserEmail }}
+</p>
+
+
+<p>
+📍 Route:
+{{ booking.Source }}
+→
+{{ booking.Destination }}
+</p>
+
+
+<p>
+📅 Date:
+{{ booking.TravelDate }}
+</p>
+
+
+<p>
+💺 Seats:
+{{ booking.SeatsBooked }}
+</p>
+
+
+<p>
+💰 Amount:
+₹{{ booking.TotalPrice }}
+</p>
+
+
+
+</div>
+
+
+{% endfor %}
+
+
+
+</div>
+
+
+{% endblock %}

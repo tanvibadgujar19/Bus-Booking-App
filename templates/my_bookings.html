@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="dashboard">
+
+<h1>
+My Bookings 🚌
+</h1>
+
+
+{% for booking in bookings %}
+
+
+<div class="booking-card">
+
+
+<h2>
+{{ booking.BusName }}
+</h2>
+
+
+<p>
+📍 
+{{ booking.Source }}
+→
+{{ booking.Destination }}
+</p>
+
+
+<p>
+📅 Travel Date:
+
+{{ booking.TravelDate }}
+
+</p>
+
+
+<p>
+💺 Seats:
+
+{{ booking.SeatsBooked }}
+
+</p>
+
+
+<p>
+💰 Amount:
+
+₹{{ booking.TotalPrice }}
+
+</p>
+
+
+<p>
+🟢 Status:
+
+Confirmed
+
+</p>
+
+
+
+<a href="/download-ticket/{{ booking.BookingId }}"
+class="dash-btn">
+
+🎟 Download Ticket
+
+</a>
+
+
+
+<a href="/cancel-booking/{{ booking.BookingId }}"
+class="cancel-btn">
+
+❌ Cancel Booking
+
+</a>
+
+
+</div>
+
+
+{% endfor %}
+
+
+</div>
+
+
+{% endblock %}

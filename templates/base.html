@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Bus Booking Application
+    </title>
+
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<nav>
+
+    <div class="logo">
+        🚌 Bus Booking
+    </div>
+
+
+    <ul>
+
+        <li>
+            <a href="/">Home</a>
+        </li>
+
+
+        <li>
+            <a href="/search">Search Bus</a>
+        </li>
+
+
+        <li>
+            <a href="/my-bookings">
+                My Bookings
+            </a>
+        </li>
+
+
+        {% if session.get("user") %}
+
+        <li>
+            <a href="/dashboard">
+                Dashboard
+            </a>
+        </li>
+
+
+        <li>
+            <a href="/logout">
+                Logout
+            </a>
+        </li>
+
+
+        {% else %}
+
+        <li>
+            <a href="/login">
+                Login
+            </a>
+        </li>
+
+
+        <li>
+            <a href="/register">
+                Register
+            </a>
+        </li>
+
+        {% endif %}
+
+
+    </ul>
+
+
+</nav>
+
+
+
+{% block content %}
+
+{% endblock %}
+
+
+
+<footer>
+
+    <p>
+        © 2026 Bus Booking Application | Built with Flask & AWS
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>
